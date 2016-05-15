@@ -45,5 +45,8 @@ public class ConvertWord2HTML {
 ```
 ## 将HTML转换成DDL SQL
 ```
+
+1. run python -m SimpleHTTPServer in the folder of the file.
+2. use the url http://127.0.0.1:8000/d377b509fe39495e169629c76de9fb54.html to visit the file.
 ```
 https://github.com/alexanderjfink/messy2sql
